@@ -1,15 +1,15 @@
-# ClipKeeper 📋
+# ClipKeeper 
 
 A lightweight, open-source macOS clipboard manager built with SwiftUI. Every time you copy something, ClipKeeper saves it — so you never lose a clip again.
 ---
 
 ## Features
 
-- 🔍 **Automatic capture** — detects anything you copy, system-wide
-- 🕐 **Timestamped history** — see exactly when each clip was copied
-- 🎨 **Colour-coded clips** — each entry gets a unique colour tag at a glance
-- 📋 **One-click re-copy** — tap the copy icon on any row to paste it back
-- 🧹 **Clear All** — wipe your clipboard history in one tap
+-  **Automatic capture** — detects anything you copy, system-wide
+-  **Timestamped history** — see exactly when each clip was copied
+-  **Colour-coded clips** — each entry gets a unique colour tag at a glance
+-  **One-click re-copy** — tap the copy icon on any row to paste it back
+-  **Clear All** — wipe your clipboard history in one tap
 
 ---
 
