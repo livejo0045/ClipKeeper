@@ -13,12 +13,6 @@ A lightweight, open-source macOS clipboard manager built with SwiftUI. Every tim
 
 ---
 
-## Screenshots
-
-> _Coming soon_
-
----
-
 ## Requirements
 
 - macOS 13 (Ventura) or later
@@ -65,14 +59,6 @@ Contributions are welcome! To get started:
 
 Please open an issue first for major changes so we can discuss the approach.
 
----
-
-## Roadmap
--  Search/filter clips
-- [ ] Menu bar icon with quick access popover
-- [ ] Image clip support
-- [ ] Pin important clips to the top
-- [ ] Keyboard shortcut to open/focus the window
 ---
 
 ## Author
